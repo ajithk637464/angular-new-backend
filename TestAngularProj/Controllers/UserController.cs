@@ -12,7 +12,7 @@ namespace TestAngularProj.Controllers
             new User { Id = 1, Name = "Ajith", Email = "ajith@mail.com", Role = "Admin" },
             new User { Id = 2, Name = "John", Email = "john@mail.com", Role = "User" },
             new User { Id = 3, Name = "Sara", Email = "sara@mail.com", Role = "Manager" },
-            new User { Id = 3, Name = "Sara", Email = "sara@mail.com", Role = "Manager" }
+            new User { Id = 3, Name = "Sara", Email = "sara@mail.com", Role = "Manageres" }
 
         };
 
